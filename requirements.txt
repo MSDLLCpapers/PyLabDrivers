@@ -1,0 +1,10 @@
+pyserial
+nidaqmx
+pyModbusTCP
+pyvisa
+pyvisa-py
+keller-protocol
+bronkhorst-propar
+pytest
+six
+ftdi-serial>=0.1.0

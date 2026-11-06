@@ -1,0 +1,97 @@
+# Global settings (optional)
+default:
+  log_level: INFO
+
+# Device-specific settings
+devices:
+  alicatmfc:
+    port: "COM5"
+    unit_id: "A"
+    baudrate: 19200
+
+  azuraknauer_analog:
+    device_name: "Dev1"
+    ttl_port: 0
+    ttl_line: 0
+    analog_out_channel: "Dev1/ao0"
+    pump_head_type: "50ml"  
+
+  azuraknauer_serial:
+    port: "COM16"
+    baudrate: 9600
+    timeout: 0.1
+    rtscts: false
+    xonxoff: true
+
+  equilibarpc:
+    port: "COM5"
+    unit_id: "A"
+    baudrate: 19200
+
+  flodx:
+    port: "COM7"
+
+  harvard:
+    port: "COM3"
+    address: 0
+
+  masterflex:
+    ao_channel: "Dev1/ao0"
+    dio_channel: "Dev1/port0/line0"
+    max_flowrate: 1000
+
+  milliGAT:
+    port: "COM4"
+    device_name: "A"
+    EU: 13430
+
+  isco_teledyne:
+    port: "COM5"
+    unit_id: 6
+
+  reaxus_teledyne:
+    port: "COM7"
+
+  vicivalco:
+    port: "COM6"
+
+  watlowf4t:
+    host: "192.168.0.220"
+    port: 502
+
+  brooksmfc:
+    tag: "62100125"
+    port: "COM9"
+    baudrate: 19200
+
+  omega_dp9800:
+    port: "COM10"  
+    baudrate: 38400  
+    timeout: 2.0 
+
+  bk9200powersupply:
+    device_spec: "ASRL6::INSTR" 
+    timeout: 2000
+
+  heidolph:
+    port: "COM11"
+
+  keller_lex1:
+    port: "COM8"
+    baud_rate: 9600
+    address: 1
+    timeout: 0.3
+    echo: True
+
+  foxy_teledyne:
+    port: "COM12"
+    baudrate: 9600
+    model: "R2"
+
+  huber_pilotone:
+    port: "COM16"
+    baudrate: 9600
+    address: 1
+
+  sielc_alltesta:
+    port: "COM13"
