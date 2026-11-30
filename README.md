@@ -741,9 +741,11 @@ python examples/example_huber_pilotone.py
 
 ## Running Tests
 
-Unit tests use [pytest](https://docs.pytest.org/) with mocked hardware:
+Unit tests use [pytest](https://docs.pytest.org/) with mocked hardware. Install the test dependency first:
 
 ```bash
+pip install -e ".[dev]"
+
 # Run all tests
 pytest
 
@@ -778,4 +780,4 @@ Contributions are welcome. Please fork the repository, create a feature branch, 
 
 ## License
 
-This project is licensed under the MIT License. See [LICENSE.txt](LICENSE.txt) for details.
+This project is licensed under the MIT License. See [LICENSE.txt](LICENSE.txt) for details. Third-party runtime dependencies and their licenses are listed in [LICENSES_THIRD_PARTY](LICENSES_THIRD_PARTY).
