@@ -19,6 +19,7 @@ setup(
         'pyvisa',
         'pyvisa-py',
         'six',
+        'pyyaml',
         'keller-protocol',
         'ftdi-serial>=0.1.0',
     ],
